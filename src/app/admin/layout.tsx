@@ -5,7 +5,7 @@ import { AdminHeader } from '@/components/admin/AdminHeader';
 import { AdminLanguageProvider } from '@/lib/i18n/AdminLanguageContext';
 
 export const metadata = {
-  title: 'Admin Portal | Glamour Nails Sydney',
+  title: 'Admin Portal | Pearl Nails',
   description: 'Internal Management and CMS Administration Portal',
   robots: 'noindex, nofollow',
 };

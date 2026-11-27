@@ -75,8 +75,8 @@ export default async function AboutPage({
     ? story.page_subtitle_en || story.page_subtitle_vi || dict.about.subtitle
     : story.page_subtitle_vi || story.page_subtitle_en || dict.about.subtitle;
   const storyEyebrow = isEn
-    ? story.story_eyebrow_en || story.story_eyebrow_vi || 'Sydney CBD Sanctuary'
-    : story.story_eyebrow_vi || story.story_eyebrow_en || 'Không Gian Đẳng Cấp Sydney CBD';
+    ? story.story_eyebrow_en || story.story_eyebrow_vi || 'Mall 88, St Leonards Sanctuary'
+    : story.story_eyebrow_vi || story.story_eyebrow_en || 'Không Gian Đẳng Cấp Tại Mall 88, St Leonards';
   const storyTitle = isEn
     ? story.story_title_en || story.story_title_vi || dict.about.storyTitle
     : story.story_title_vi || story.story_title_en || dict.about.storyTitle;
@@ -96,8 +96,8 @@ export default async function AboutPage({
     ? story.stat1_value_en || story.stat1_value_vi || '8+ Years'
     : story.stat1_value_vi || story.stat1_value_en || '8+ Năm';
   const stat1Label = isEn
-    ? story.stat1_label_en || story.stat1_label_vi || 'Sydney CBD Excellence'
-    : story.stat1_label_vi || story.stat1_label_en || 'Kinh Nghiệm Tại Sydney CBD';
+    ? story.stat1_label_en || story.stat1_label_vi || 'Mall 88, St Leonards'
+    : story.stat1_label_vi || story.stat1_label_en || 'Mall 88, St Leonards';
   const stat2Value = isEn
     ? story.stat2_value_en || story.stat2_value_vi || '15,000+'
     : story.stat2_value_vi || story.stat2_value_en || '15.000+';
@@ -321,12 +321,12 @@ export default async function AboutPage({
             <span>{isEn ? 'Location & Sanctuary' : 'Vị Trí & Không Gian Salon'}</span>
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-salon-950">
-            {isEn ? 'Visit Our Sydney CBD Sanctuary' : 'Ghé Thăm Salon Tại Trung Tâm Sydney'}
+            {isEn ? 'Visit Pearl Nails at Mall 88, St Leonards' : 'Ghé Thăm Pearl Nails Tại Mall 88, St Leonards'}
           </h2>
           <p className="text-sm sm:text-base text-gray-600 leading-relaxed font-sans">
             {isEn
-              ? 'Conveniently situated along historic George Street, moments away from Wynyard Station and Circular Quay.'
-              : 'Tọa lạc tại vị trí đắc địa trên đường George Street, chỉ cách ga Wynyard và Circular Quay vài bước chân.'}
+              ? 'Conveniently located at Mall 88, 88 Christie St, St Leonards NSW 2065 — moments away from St Leonards Station and Crows Nest Metro.'
+              : 'Tọa lạc tại vị trí thuận tiện trong trung tâm Mall 88, 88 Christie St, St Leonards NSW 2065 — chỉ cách ga St Leonards và ga Metro Crows Nest vài phút đi bộ.'}
           </p>
         </div>
 
@@ -341,7 +341,7 @@ export default async function AboutPage({
               allowFullScreen={false}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Glamour Nails Sydney Google Maps Location"
+              title="Pearl Nails St Leonards Google Maps Location"
               className="flex-1 w-full min-h-[340px]"
             />
             <div className="p-4 bg-white/95 backdrop-blur-md border-t border-gray-100 flex items-center justify-between gap-4">
@@ -392,12 +392,12 @@ export default async function AboutPage({
                     </div>
                     <div>
                       <p className="text-xs font-bold text-gray-900">
-                        {isEn ? 'By Train & Metro' : 'Tàu Hỏa & Metro'}
+                        {isEn ? 'By Train (T1 North Shore)' : 'Tàu Hỏa (Tuyến T1 North Shore)'}
                       </p>
                       <p className="text-xs text-gray-600 leading-relaxed font-sans">
                         {isEn
-                          ? '2-minute stroll from Wynyard Station (George St Exit) or Circular Quay Station.'
-                          : 'Đi bộ 2 phút từ ga Wynyard (lối ra George St) hoặc ga Circular Quay.'}
+                          ? '1-minute walk from St Leonards Station directly to Mall 88 on Christie Street.'
+                          : 'Đi bộ 1 phút từ ga St Leonards thẳng tới trung tâm Mall 88 trên đường Christie Street.'}
                       </p>
                     </div>
                   </div>
@@ -408,12 +408,12 @@ export default async function AboutPage({
                     </div>
                     <div>
                       <p className="text-xs font-bold text-gray-900">
-                        {isEn ? 'Sydney Light Rail' : 'Tàu Điện Tuyến Nhẹ (Light Rail)'}
+                        {isEn ? 'Sydney Metro (Crows Nest)' : 'Tàu Điện Ngầm Sydney Metro'}
                       </p>
                       <p className="text-xs text-gray-600 leading-relaxed font-sans">
                         {isEn
-                          ? 'Conveniently opposite Bridge Street Light Rail Stop (L2 / L3 lines).'
-                          : 'Nằm đối diện trạm Bridge Street Light Rail (các tuyến L2 / L3).'}
+                          ? '5-minute stroll from Crows Nest Metro Station along Pacific Highway.'
+                          : 'Đi bộ 5 phút từ ga Metro Crows Nest dọc theo trục đường Pacific Highway.'}
                       </p>
                     </div>
                   </div>
@@ -424,12 +424,12 @@ export default async function AboutPage({
                     </div>
                     <div>
                       <p className="text-xs font-bold text-gray-900">
-                        {isEn ? 'Parking Facilities' : 'Bãi Đậu Xe Ô Tô'}
+                        {isEn ? 'Mall 88 Parking Facilities' : 'Bãi Đậu Xe Mall 88'}
                       </p>
                       <p className="text-xs text-gray-600 leading-relaxed font-sans">
                         {isEn
-                          ? 'Undercover parking available at Wilson Parking 188 George St & Grosvenor Place.'
-                          : 'Bãi đỗ xe có mái che an toàn tại Wilson Parking 188 George St & Grosvenor Place.'}
+                          ? 'Direct undercover parking inside Mall 88 (88 Christie St, St Leonards NSW 2065).'
+                          : 'Bãi đỗ xe tầng hầm có mái che ngay bên dưới Mall 88 (88 Christie St, St Leonards NSW 2065).'}
                       </p>
                     </div>
                   </div>

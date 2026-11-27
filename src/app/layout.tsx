@@ -5,11 +5,11 @@ import { TopProgressBar } from '@/components/common/TopProgressBar';
 export const metadata: Metadata = {
   metadataBase: new URL('https://glamournails.com.au'),
   title: {
-    template: '%s | Glamour Nails & Beauty Lounge Sydney',
-    default: 'Glamour Nails & Beauty Lounge Sydney | Bespoke Nail Artistry & Spa',
+    template: '%s | Pearl Nails',
+    default: 'Pearl Nails | Mall 88, St Leonards NSW 2065',
   },
   description:
-    'Sydney CBD premier nail lounge specializing in Russian manicures, bespoke 3D nail art, organic SNS dipping, and luxury spa treatments.',
+    'Pearl Nails at Mall 88/88 Christie St, St Leonards NSW 2065 — bespoke nail artistry, Russian manicures, organic SNS dipping, and medical-grade spa care.',
 };
 
 export default function RootLayout({

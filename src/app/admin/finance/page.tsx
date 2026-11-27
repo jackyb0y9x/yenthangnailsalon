@@ -405,7 +405,7 @@ export default function FinanceDashboardPage() {
             </span>
           </div>
           <p className="text-sm text-slate-400 mt-1">
-            Australian Financial Year (1 July – 30 June) & Quarterly BAS Tracking • Sydney CBD Lounge
+            Australian Financial Year (1 July – 30 June) & Quarterly BAS Tracking • Pearl Nails St Leonards
           </p>
         </div>
 

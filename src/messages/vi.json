@@ -1,13 +1,13 @@
 {
   "common": {
     "brandName": "Glamour Nails & Spa Sydney",
-    "shortName": "Glamour Nails Sydney",
-    "tagline": "Chăm Sóc Móng Cao Cấp Tại Sydney",
+    "shortName": "Pearl Nails",
+    "tagline": "Mall 88, St Leonards • Nơi Vẻ Đẹp Gặp Gỡ Sự Tận Tâm",
     "abn": "ABN: 51 824 753 556",
     "phone": "+61 2 9123 4567",
     "mobile": "0412 345 678",
     "email": "hello@glamournails.com.au",
-    "address": "Suite 2, 188 George Street, Sydney NSW 2000",
+    "address": "Mall 88/88 Christie St, St Leonards NSW 2065",
     "statusOpen": "Đang Mở Cửa — Đóng lúc 8:00 PM",
     "statusClosed": "Đang Đóng Cửa",
     "statusHoliday": "Nghỉ Lễ Đóng Cửa",
@@ -26,9 +26,9 @@
     "closeMenu": "Đóng Menu"
   },
   "hero": {
-    "badge": "Tiệm Nail Cao Cấp Hàng Đầu Sydney CBD",
+    "badge": "Pearl Nails • Mall 88, St Leonards",
     "headline": "Chăm Sóc Móng Cao Cấp Tại Sydney",
-    "subheadline": "Nghệ thuật làm móng tinh tế, nhúng bột SNS và chuẩn vệ sinh cao cấp tại Sydney.",
+    "subheadline": "Nghệ thuật làm móng tinh tế, nhúng bột SNS và chuẩn vệ sinh y khoa tại Mall 88, St Leonards NSW 2065.",
     "ctaPrimary": "Đặt Lịch Hẹn",
     "ctaSecondary": "Xem Bảng Giá",
     "statClients": "15.000+ Khách Hàng Hài Lòng",
@@ -53,14 +53,14 @@
     "closeLightbox": "Đóng",
     "zoomIn": "Phóng To",
     "zoomOut": "Thu Nhỏ",
-    "instagramCta": "Theo dõi @glamournails.sydney để cập nhật mẫu mới mỗi ngày"
+    "instagramCta": "Theo dõi @pearlnails.stleonards để cập nhật mẫu mới mỗi ngày"
   },
   "about": {
-    "title": "Câu Chuyện Glamour Nails",
-    "subtitle": "Nơi kỹ thuật điêu luyện của nghệ nhân Việt hòa quyện cùng tiêu chuẩn dịch vụ cao cấp của Úc.",
-    "storyTitle": "Hơn 8 Năm Tinh Hoa Nghệ Thuật Móng Tại Sydney CBD",
-    "storyP1": "Thành lập năm 2018 tại trung tâm sôi động của Sydney, Glamour Nails & Spa ra đời với sứ mệnh: nâng tầm dịch vụ làm móng thành trải nghiệm thư giãn đẳng cấp, an toàn và tinh tế.",
-    "storyP2": "Chúng tôi quy tụ đội ngũ chuyên viên gốc Việt tài hoa kết hợp phong cách phục vụ hiếu khách của nước Úc cùng quy chuẩn vệ sinh y tế khắt khe nhất.",
+    "title": "Câu Chuyện Pearl Nails",
+    "subtitle": "Nơi vẻ đẹp gặp gỡ sự tận tâm — kỹ thuật điêu luyện hòa quyện cùng tiêu chuẩn dịch vụ cao cấp của Úc.",
+    "storyTitle": "Tinh Hoa Nghệ Thuật Móng Tại Mall 88, St Leonards",
+    "storyP1": "Tọa lạc tại Mall 88/88 Christie St, St Leonards NSW 2065, Pearl Nails ra đời với sứ mệnh: nâng tầm dịch vụ làm móng thành trải nghiệm thư giãn đẳng cấp, an toàn và tinh tế.",
+    "storyP2": "Chúng tôi quy tụ đội ngũ chuyên viên tài hoa kết hợp phong cách phục vụ tận tâm cùng quy chuẩn vệ sinh y tế khắt khe nhất.",
     "hygieneTitle": "Cam Kết Vệ Sinh & An Toàn Tuyệt Đối",
     "hygieneText": "Medical-grade autoclave sterilization and disposable files.",
     "hygienePillar1Title": "Nồi Hấp Khử Trùng Y Khoa 134°C",
@@ -74,7 +74,7 @@
   },
   "contact": {
     "title": "Ghé Thăm & Đặt Lịch Hẹn",
-    "subtitle": "Rất hân hạnh được đón tiếp quý khách tại không gian sang trọng trên đường George Street, Sydney.",
+    "subtitle": "Rất hân hạnh được đón tiếp quý khách tại không gian sang trọng của Pearl Nails ở Mall 88/88 Christie St, St Leonards NSW 2065.",
     "addressTitle": "Địa Chỉ Salon",
     "hoursTitle": "Giờ Mở Cửa",
     "phoneTitle": "Điện Thoại & Hỗ Trợ",
@@ -121,7 +121,7 @@
     "dismiss": "Đóng"
   },
   "footer": {
-    "about": "Tiệm nail boutique cao cấp tại Sydney CBD, kết hợp kỹ thuật tinh xảo của nghệ nhân Việt cùng phong cách sang trọng và tiêu chuẩn vệ sinh y khoa của Úc.",
+    "about": "Pearl Nails tại Mall 88/88 Christie St, St Leonards NSW 2065 — kết hợp kỹ thuật tinh xảo của nghệ nhân cùng phong cách sang trọng và tiêu chuẩn vệ sinh y khoa của Úc.",
     "quickLinks": "Liên Kết Nhanh",
     "contactInfo": "Liên Hệ & Địa Chỉ",
     "openingHours": "Giờ Làm Việc",
@@ -130,16 +130,16 @@
     "abnText": "ABN: 51 824 753 556"
   },
   "meta": {
-    "homeTitle": "Glamour Nails & Spa Sydney - Tiệm Móng Đẳng Cấp",
-    "homeDesc": "Tiệm nail đẳng cấp tại Sydney CBD chuyên manicure, pedicure, nhúng SNS và vẽ móng nghệ thuật chuẩn y khoa.",
-    "ogTitle": "Glamour Nails Sydney | Tiệm Nail Sang Trọng",
-    "servicesTitle": "Bảng Giá Dịch Vụ | Glamour Nails Sydney",
-    "servicesDesc": "Bảng giá chi tiết dịch vụ manicure, pedicure spa, nhúng bột SNS và đắp móng acrylic cao cấp bằng AUD tại Sydney.",
-    "galleryTitle": "Bộ Sưu Tập Mẫu Móng Đẹp | Glamour Nails Sydney",
-    "galleryDesc": "Khám phá bộ sưu tập mẫu móng vẽ tay, ombre, tráng gương chrome và mẫu móng cô dâu sang trọng tại Sydney.",
-    "aboutTitle": "Về Chúng Tôi & Tiêu Chuẩn Vệ Sinh | Glamour Nails Sydney",
-    "aboutDesc": "Tìm hiểu hành trình 8 năm tại Sydney CBD, quy trình khử trùng y khoa autoclave 134°C và đội ngũ kỹ thuật viên tài hoa.",
-    "contactTitle": "Liên Hệ & Đặt Lịch Hẹn | Glamour Nails Sydney",
-    "contactDesc": "Liên hệ tiệm Glamour Nails & Spa Sydney. Đặt lịch hẹn tư vấn mẫu móng hoặc ghé thăm chúng tôi tại 188 George Street."
+    "homeTitle": "Pearl Nails - Tiệm Móng Đẳng Cấp Tại St Leonards",
+    "homeDesc": "Pearl Nails tại Mall 88/88 Christie St, St Leonards NSW 2065 chuyên manicure, pedicure, nhúng SNS và vẽ móng nghệ thuật chuẩn y khoa.",
+    "ogTitle": "Pearl Nails | Mall 88, St Leonards",
+    "servicesTitle": "Bảng Giá Dịch Vụ | Pearl Nails",
+    "servicesDesc": "Bảng giá chi tiết dịch vụ manicure, pedicure spa, nhúng bột SNS và đắp móng cao cấp bằng AUD tại Pearl Nails, St Leonards.",
+    "galleryTitle": "Bộ Sưu Tập Mẫu Móng Đẹp | Pearl Nails",
+    "galleryDesc": "Khám phá bộ sưu tập mẫu móng vẽ tay, ombre, tráng gương chrome và đính ngọc trai sang trọng tại Pearl Nails St Leonards.",
+    "aboutTitle": "Về Chúng Tôi & Tiêu Chuẩn Vệ Sinh | Pearl Nails",
+    "aboutDesc": "Tìm hiểu câu chuyện Pearl Nails tại Mall 88, St Leonards, quy trình khử trùng y khoa autoclave 134°C và đội ngũ kỹ thuật viên tài hoa.",
+    "contactTitle": "Liên Hệ & Đặt Lịch Hẹn | Pearl Nails",
+    "contactDesc": "Liên hệ Pearl Nails tại Mall 88/88 Christie St, St Leonards NSW 2065. Đặt lịch hẹn tư vấn mẫu móng ngay hôm nay."
   }
 }

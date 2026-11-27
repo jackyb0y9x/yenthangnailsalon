@@ -56,7 +56,7 @@ export default async function ContactPage({
       <div className="text-center space-y-4 max-w-3xl mx-auto">
         <div className="inline-flex items-center gap-2 rounded-full bg-salon-50 border border-salon-200 px-3.5 py-1 text-xs text-salon-800 font-medium">
           <Sparkles className="w-3.5 h-3.5 text-champagne-500" />
-          <span>Sydney CBD Boutique Lounge</span>
+          <span>Pearl Nails • Mall 88, St Leonards</span>
         </div>
         <h1 className="font-serif text-4xl sm:text-5xl font-bold text-salon-950 tracking-tight">
           {dict.contact.title}
@@ -84,7 +84,9 @@ export default async function ContactPage({
                       : dict.common.address}
                   </p>
                   <p className="text-xs text-gray-500 mt-0.5">
-                    Opposite Wynyard Station / George St Light Rail
+                    {isEn
+                      ? 'Mall 88, 88 Christie St — 1 min walk from St Leonards Station'
+                      : 'Mall 88, 88 Christie St — cách ga St Leonards 1 phút đi bộ'}
                   </p>
                 </div>
               </div>

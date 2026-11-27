@@ -42,7 +42,7 @@ export default async function AdminDashboardPage() {
     {
       label: 'Active Technicians',
       value: '4',
-      trend: 'Sydney CBD Roster',
+      trend: 'St Leonards Roster',
       icon: Users,
       color: 'text-blue-400',
       bg: 'bg-blue-950/40',
@@ -69,7 +69,7 @@ export default async function AdminDashboardPage() {
             Admin Dashboard ({role})
           </h1>
           <p className="text-sm text-slate-400 mt-1">
-            Real-time management overview for Glamour Nails & Beauty Lounge Sydney CBD.
+            Real-time management overview for Pearl Nails • Mall 88, St Leonards NSW 2065.
           </p>
         </div>
         <div className="flex items-center gap-3">

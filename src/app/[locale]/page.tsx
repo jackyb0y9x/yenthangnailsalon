@@ -116,8 +116,8 @@ export default async function HomePage({
       title: isEn ? service.name_en : (service.name_vi || service.name_en),
       category: service.category,
       description: isEn
-        ? (service.description_en || 'Bespoke nail artistry and holistic spa care crafted with hospital-grade hygiene in Sydney CBD.')
-        : (service.description_vi || service.description_en || 'Dịch vụ chăm sóc móng và spa thư giãn cao cấp, thực hiện tỉ mỉ theo quy chuẩn vệ sinh y khoa tại Sydney CBD.'),
+        ? (service.description_en || 'Bespoke nail artistry and holistic spa care crafted with hospital-grade hygiene at Mall 88, St Leonards.')
+        : (service.description_vi || service.description_en || 'Dịch vụ chăm sóc móng và spa thư giãn cao cấp, thực hiện tỉ mỉ theo quy chuẩn vệ sinh y khoa tại Mall 88, St Leonards.'),
       imageUrl: service.image_url || fallbackImages[idx % fallbackImages.length],
       priceAud: Number.isFinite(priceAud) ? priceAud : 0,
       durationMinutes: Number(service.duration_minutes || 45),
@@ -151,7 +151,7 @@ export default async function HomePage({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={heroImageUrl}
-            alt="Glamour Nails Sydney Luxury Lounge"
+            alt="Pearl Nails — Mall 88, St Leonards"
             className="w-full h-full object-cover object-center scale-105 transition-transform duration-1000 ease-out"
             style={{
               filter: 'brightness(0.8) contrast(1.08)',
@@ -174,7 +174,7 @@ export default async function HomePage({
           {/* Glowing Luxury Badge */}
           <div className="inline-flex items-center gap-2 rounded-full bg-black/40 hover:bg-black/50 backdrop-blur-md border border-champagne-400/50 px-5 py-2 text-xs sm:text-sm font-semibold tracking-widest text-champagne-200 uppercase shadow-lg shadow-champagne-950/50 transition-all hover:scale-105">
             <Sparkles className="w-4 h-4 text-champagne-400 animate-spin-slow" />
-            <span>{typedLocale === 'vi' ? 'Sydney CBD • Tiệm Móng Sang Trọng Đẳng Cấp' : 'Sydney CBD • Luxury Boutique Nail Sanctuary'}</span>
+            <span>{typedLocale === 'vi' ? 'Pearl Nails • Mall 88, St Leonards' : 'Pearl Nails • Mall 88, St Leonards'}</span>
           </div>
 
           {/* Main Headline (Nghệ Thuật Làm Móng & Chăm Sóc Spa Thư Giãn Đẳng Cấp) */}
@@ -318,22 +318,22 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* Interactive Google Maps & Sydney CBD Location Sanctuary (Configured via CMS) */}
+      {/* Interactive Google Maps & St Leonards Location Sanctuary (Configured via CMS) */}
       <section id="location-map" className="w-full bg-gradient-to-b from-salon-950 via-slate-950 to-salon-950 text-white py-16 sm:py-20 border-y border-champagne-500/20 scroll-mt-24">
         <div className="w-full px-4 sm:px-8 lg:px-16 2xl:px-24 space-y-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-2 border-b border-slate-800/80">
             <div className="space-y-3 max-w-2xl">
               <span className="inline-flex items-center gap-2 rounded-full bg-champagne-950/70 border border-champagne-400/40 px-3.5 py-1 text-xs font-semibold tracking-widest text-champagne-300 uppercase">
                 <MapPin className="w-3.5 h-3.5 text-champagne-400" />
-                <span>{isEn ? 'Prime Sydney CBD Location' : 'Vị Trí Đắc Địa Trung Tâm Sydney'}</span>
+                <span>{isEn ? 'Mall 88 • St Leonards NSW 2065' : 'Mall 88 • St Leonards NSW 2065'}</span>
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-white leading-tight">
-                {isEn ? 'Find & Visit Our Boutique Salon' : 'Bản Đồ Vị Trí & Hướng Dẫn Đường Đi'}
+                {isEn ? 'Find & Visit Pearl Nails' : 'Bản Đồ Vị Trí & Hướng Dẫn Đường Đi'}
               </h2>
               <p className="text-sm sm:text-base text-gray-300 leading-relaxed font-sans">
                 {isEn
-                  ? 'Conveniently located along George Street in Sydney CBD, mere steps from Wynyard Station, Circular Quay, and Bridge Street Light Rail.'
-                  : 'Tọa lạc tại mặt tiền đường George Street sầm uất ngay trung tâm Sydney, chỉ cách ga Wynyard, Circular Quay và trạm Light Rail Bridge Street vài bước chân.'}
+                  ? 'Conveniently located at Mall 88, 88 Christie St, St Leonards NSW 2065 — moments from St Leonards Station, Crows Nest Metro, and direct underground parking.'
+                  : 'Tọa lạc tại Mall 88, 88 Christie St, St Leonards NSW 2065 — ngay cạnh ga St Leonards, gần ga Metro Crows Nest và có bãi đỗ xe tầng hầm tiện lợi.'}
               </p>
             </div>
 
@@ -391,8 +391,8 @@ export default async function HomePage({
                   <Navigation className="w-4 h-4" />
                 </div>
                 <div>
-                  <p className="font-semibold text-white">{isEn ? 'Wynyard Station' : 'Ga Tàu Wynyard'}</p>
-                  <p className="text-[11px] text-slate-400">{isEn ? '2 min walk via George St' : '2 phút đi bộ qua George St'}</p>
+                  <p className="font-semibold text-white">{isEn ? 'St Leonards Station' : 'Ga Tàu St Leonards'}</p>
+                  <p className="text-[11px] text-slate-400">{isEn ? '1 min walk via Christie St' : '1 phút đi bộ qua Christie St'}</p>
                 </div>
               </div>
 
@@ -401,8 +401,8 @@ export default async function HomePage({
                   <Compass className="w-4 h-4" />
                 </div>
                 <div>
-                  <p className="font-semibold text-white">{isEn ? 'Light Rail L2 / L3' : 'Tàu Điện Tuyến Nhẹ L2 / L3'}</p>
-                  <p className="text-[11px] text-slate-400">{isEn ? 'Opposite Bridge St Stop' : 'Đối diện trạm Bridge Street'}</p>
+                  <p className="font-semibold text-white">{isEn ? 'Crows Nest Metro' : 'Ga Metro Crows Nest'}</p>
+                  <p className="text-[11px] text-slate-400">{isEn ? '5 min walk via Pacific Hwy' : '5 phút đi bộ qua Pacific Hwy'}</p>
                 </div>
               </div>
 
@@ -411,8 +411,8 @@ export default async function HomePage({
                   <MapPin className="w-4 h-4" />
                 </div>
                 <div>
-                  <p className="font-semibold text-white">{isEn ? 'Secure Parking' : 'Bãi Đỗ Xe Tiện Lợi'}</p>
-                  <p className="text-[11px] text-slate-400">{isEn ? 'Wilson Parking 188 George St' : 'Wilson Parking 188 George St'}</p>
+                  <p className="font-semibold text-white">{isEn ? 'Mall 88 Parking' : 'Bãi Đỗ Xe Mall 88'}</p>
+                  <p className="text-[11px] text-slate-400">{isEn ? 'Underground parking at 88 Christie St' : 'Bãi đỗ xe tầng hầm 88 Christie St'}</p>
                 </div>
               </div>
             </div>

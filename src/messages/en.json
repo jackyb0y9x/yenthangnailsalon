@@ -1,13 +1,13 @@
 {
   "common": {
     "brandName": "Glamour Nails & Spa Sydney",
-    "shortName": "Glamour Nails Sydney",
-    "tagline": "Luxury Australian Nail Care",
+    "shortName": "Pearl Nails",
+    "tagline": "Mall 88, St Leonards • Where beauty meets care",
     "abn": "ABN: 51 824 753 556",
     "phone": "+61 2 9123 4567",
     "mobile": "0412 345 678",
     "email": "hello@glamournails.com.au",
-    "address": "Suite 2, 188 George Street, Sydney NSW 2000",
+    "address": "Mall 88/88 Christie St, St Leonards NSW 2065",
     "statusOpen": "Open Now — Closes at 8:00 PM",
     "statusClosed": "Closed Now",
     "statusHoliday": "Closed for Holiday",
@@ -26,9 +26,9 @@
     "closeMenu": "Close Menu"
   },
   "hero": {
-    "badge": "Sydney CBD's Premier Nail Destination",
+    "badge": "Pearl Nails • Mall 88, St Leonards",
     "headline": "Luxury Australian Nail Care",
-    "subheadline": "Bespoke nail artistry, SNS dipping, and medical-grade hygiene in Sydney.",
+    "subheadline": "Bespoke nail artistry, SNS dipping, and medical-grade hygiene at Mall 88, St Leonards NSW 2065.",
     "ctaPrimary": "Book Consultation",
     "ctaSecondary": "Explore Menu",
     "statClients": "15,000+ Happy Clients",
@@ -53,14 +53,14 @@
     "closeLightbox": "Close",
     "zoomIn": "Zoom In",
     "zoomOut": "Zoom Out",
-    "instagramCta": "Follow @glamournails.sydney for daily inspirations"
+    "instagramCta": "Follow @pearlnails.stleonards for daily inspirations"
   },
   "about": {
-    "title": "The Glamour Nails Story",
-    "subtitle": "Where Vietnamese precision artistry meets Australian luxury standards.",
-    "storyTitle": "8+ Years of Nail Perfection in Sydney CBD",
-    "storyP1": "Founded in 2018 in the vibrant heart of Sydney, Glamour Nails & Spa was born with a single mission: to elevate nail care into an uncompromising ritual of beauty, safety, and wellness.",
-    "storyP2": "Our salon brings together the legendary dexterity and patience of Vietnamese master nail artisans with Australian hospitality and stringent healthcare hygiene protocols.",
+    "title": "The Pearl Nails Story",
+    "subtitle": "Where beauty meets care — bespoke nail precision paired with Australian luxury standards.",
+    "storyTitle": "Where Beauty Meets Care at Mall 88, St Leonards",
+    "storyP1": "Located at Mall 88/88 Christie St, St Leonards NSW 2065, Pearl Nails was born with a single mission: to elevate nail care into an uncompromising ritual of beauty, safety, and wellness.",
+    "storyP2": "Our salon brings together skilled master nail artisans with warm Australian hospitality and stringent healthcare hygiene protocols.",
     "hygieneTitle": "Our Hygiene & Safety Guarantee",
     "hygieneText": "Medical-grade autoclave sterilization and disposable files.",
     "hygienePillar1Title": "Hospital-Grade Autoclave",
@@ -74,7 +74,7 @@
   },
   "contact": {
     "title": "Visit or Inquire",
-    "subtitle": "We'd love to welcome you to our George Street sanctuary in Sydney CBD.",
+    "subtitle": "We'd love to welcome you to Pearl Nails at Mall 88/88 Christie St, St Leonards NSW 2065.",
     "addressTitle": "Salon Address",
     "hoursTitle": "Trading Hours",
     "phoneTitle": "Telephone & Inquiries",
@@ -121,7 +121,7 @@
     "dismiss": "Dismiss"
   },
   "footer": {
-    "about": "Premier Australian boutique nail lounge in Sydney CBD combining traditional Vietnamese nail precision with modern Australian luxury aesthetics and medical-grade sterilization.",
+    "about": "Premier boutique nail salon at Mall 88/88 Christie St, St Leonards NSW 2065 combining refined nail artistry with modern Australian luxury aesthetics and medical-grade sterilization.",
     "quickLinks": "Quick Links",
     "contactInfo": "Contact & Location",
     "openingHours": "Trading Hours",
@@ -130,16 +130,16 @@
     "abnText": "ABN: 51 824 753 556"
   },
   "meta": {
-    "homeTitle": "Glamour Nails & Spa Sydney - Luxury Nails",
-    "homeDesc": "Premier Australian Nail Salon in Sydney CBD offering bespoke manicure, pedicure, SNS dipping, and European-grade nail artistry.",
-    "ogTitle": "Glamour Nails Sydney | Luxury Salon",
-    "servicesTitle": "Service Menu & Pricing | Glamour Nails Sydney",
-    "servicesDesc": "Explore our full range of manicure, spa pedicure, SNS dipping powder, and sculpted acrylic services with transparent AUD pricing.",
-    "galleryTitle": "Nail Art Gallery & Lookbook | Glamour Nails Sydney",
-    "galleryDesc": "Browse our luxury collection of handcrafted nail designs, ombre extensions, chrome finishes, and bridal nail art.",
-    "aboutTitle": "About Our Salon & Hygiene Standards | Glamour Nails Sydney",
-    "aboutDesc": "Discover our 8-year legacy in Sydney CBD, hospital-grade autoclave sterilization, disposable files, and master technicians.",
-    "contactTitle": "Contact & Book Consultation | Glamour Nails Sydney",
-    "contactDesc": "Get in touch with Glamour Nails & Spa Sydney. Book your bespoke nail consultation or visit us at 188 George Street."
+    "homeTitle": "Pearl Nails - Mall 88, St Leonards",
+    "homeDesc": "Pearl Nails at Mall 88/88 Christie St, St Leonards NSW 2065 offering bespoke manicure, pedicure, SNS dipping, and medical-grade nail artistry.",
+    "ogTitle": "Pearl Nails | Mall 88, St Leonards",
+    "servicesTitle": "Service Menu & Pricing | Pearl Nails",
+    "servicesDesc": "Explore our full range of manicure, spa pedicure, SNS dipping powder, and sculpted nail services with transparent AUD pricing at Pearl Nails, St Leonards.",
+    "galleryTitle": "Nail Art Gallery & Lookbook | Pearl Nails",
+    "galleryDesc": "Browse our curated collection of handcrafted nail designs, ombre extensions, chrome finishes, and pearl nail art at Pearl Nails St Leonards.",
+    "aboutTitle": "About Pearl Nails & Hygiene Standards | St Leonards",
+    "aboutDesc": "Discover Pearl Nails at Mall 88, St Leonards, hospital-grade autoclave sterilization, disposable files, and master technicians.",
+    "contactTitle": "Contact & Book Consultation | Pearl Nails",
+    "contactDesc": "Get in touch with Pearl Nails. Book your bespoke nail consultation or visit us at Mall 88/88 Christie St, St Leonards NSW 2065."
   }
 }

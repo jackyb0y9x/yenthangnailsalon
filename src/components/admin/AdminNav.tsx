@@ -140,7 +140,7 @@ export function AdminNav({ role = 'manager', userEmail = '' }: AdminNavProps) {
           </div>
           <div>
             <h2 className="font-serif font-bold text-base text-white tracking-tight leading-tight">
-              Glamour Nails
+              Pearl Nails
             </h2>
             <p className="text-[11px] text-champagne-300 font-mono tracking-wider uppercase">
               Admin Portal
