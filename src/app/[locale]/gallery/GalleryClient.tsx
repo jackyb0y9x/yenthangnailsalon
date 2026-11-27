@@ -186,15 +186,25 @@ export function GalleryClient({
                 onClick={() => setLightboxIndex(index)}
                 className="gallery-item group relative rounded-2xl overflow-hidden bg-white border border-gray-200 shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col justify-between"
               >
-                <div className="aspect-square overflow-hidden bg-gray-100 relative">
+                <div className="aspect-[4/5] overflow-hidden bg-salon-950 relative">
+                  {/* Ambient Blurred Backdrop */}
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={item.image_url}
+                    alt=""
+                    aria-hidden="true"
+                    loading="lazy"
+                    className="absolute inset-0 w-full h-full object-cover object-center scale-110 blur-xl opacity-35 saturate-125 pointer-events-none select-none"
+                  />
+                  {/* Main Crisp Full-Fit Gallery Image */}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={item.image_url}
                     alt={title}
                     loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="relative z-[1] w-full h-full object-contain object-center group-hover:scale-[1.02] transition-transform duration-500"
                   />
-                  <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <div className="absolute inset-0 z-[2] bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                     <span className="p-3 rounded-full bg-white/90 text-salon-900 shadow-md">
                       <ZoomIn className="w-5 h-5" />
                     </span>

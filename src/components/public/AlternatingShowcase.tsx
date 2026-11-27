@@ -143,23 +143,33 @@ function ShowcaseRow({
       }`}
     >
       <div
-        className="group relative rounded-3xl overflow-hidden bg-white border border-champagne-200/80 shadow-md hover:shadow-2xl transition-all duration-500 grid grid-cols-1 lg:grid-cols-12 items-stretch lg:h-[440px] xl:h-[460px]"
+        className="group relative rounded-3xl overflow-hidden bg-white border border-champagne-200/80 shadow-md hover:shadow-2xl transition-all duration-500 grid grid-cols-1 lg:grid-cols-12 items-stretch lg:h-[480px] xl:h-[520px]"
       >
-        {/* Full-Bleed Image Half (Strictly Uniform Frame Across All Rows) */}
+        {/* Full-Fit Image Half (Shows 100% of nail photo with ambient blurred backdrop, zero over-zoom) */}
         <div
-          className={`lg:col-span-7 relative overflow-hidden bg-salon-950 h-[260px] sm:h-[340px] md:h-[380px] lg:h-full ${
+          className={`lg:col-span-6 relative overflow-hidden bg-salon-950 h-[340px] sm:h-[420px] md:h-[460px] lg:h-full ${
             isEven ? 'lg:order-1' : 'lg:order-2'
           }`}
         >
+          {/* Ambient Blurred Backdrop */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={item.imageUrl}
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+            className="absolute inset-0 w-full h-full object-cover object-center scale-110 blur-2xl opacity-35 saturate-125 pointer-events-none select-none"
+          />
+          {/* Main Crisp Full-Fit Product Image */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={item.imageUrl}
             alt={item.title}
             loading="lazy"
-            className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+            className="relative z-[1] w-full h-full object-contain object-center drop-shadow-[0_12px_28px_rgba(0,0,0,0.45)] group-hover:scale-[1.02] transition-transform duration-700 ease-out"
           />
-          {/* Gradient Overlay for Cinematic Depth */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent lg:hidden" />
+          {/* Gradient Overlay for Mobile Readability */}
+          <div className="absolute inset-0 z-[2] bg-gradient-to-t from-black/70 via-black/15 to-transparent lg:hidden pointer-events-none" />
 
           {/* Floating Pill on image */}
           <div className="absolute top-4 left-4 sm:top-6 sm:left-6 z-10 flex flex-wrap gap-2">
@@ -189,7 +199,7 @@ function ShowcaseRow({
 
         {/* Editorial Content Half */}
         <div
-          className={`lg:col-span-5 p-6 sm:p-8 lg:p-10 xl:p-12 flex flex-col justify-between space-y-5 lg:h-full ${
+          className={`lg:col-span-6 p-6 sm:p-8 lg:p-10 xl:p-12 flex flex-col justify-between space-y-5 lg:h-full ${
             isEven ? 'lg:order-2' : 'lg:order-1'
           }`}
         >

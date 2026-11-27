@@ -152,7 +152,7 @@ export default async function HomePage({
           <img
             src={heroImageUrl}
             alt="Pearl Nails — Mall 88, St Leonards"
-            className="w-full h-full object-cover object-center scale-105 transition-transform duration-1000 ease-out"
+            className="w-full h-full object-cover object-center transition-transform duration-1000 ease-out"
             style={{
               filter: 'brightness(0.8) contrast(1.08)',
             }}

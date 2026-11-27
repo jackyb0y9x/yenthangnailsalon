@@ -165,19 +165,29 @@ export function FeaturedLookbookSlider({ items, locale }: FeaturedLookbookSlider
                 className="gallery-card w-full flex-shrink-0"
                 style={{ minWidth: '100%' }}
               >
-                <div className="grid grid-cols-1 lg:grid-cols-12 w-full lg:h-[460px] xl:h-[490px]">
-                  {/* Left Balanced 6/12 Image Showcase (Crisp 4:3 Proportion, Full-Fill Without Over-Zoom) */}
-                  <div className="lg:col-span-6 relative group overflow-hidden bg-salon-950 h-[300px] sm:h-[380px] md:h-[430px] lg:h-full">
+                <div className="grid grid-cols-1 lg:grid-cols-12 w-full lg:h-[500px] xl:h-[540px]">
+                  {/* Left Balanced 5/12 Image Showcase (Full-Fit With Ambient Blurred Backdrop, Zero Over-Zoom) */}
+                  <div className="lg:col-span-5 relative group overflow-hidden bg-salon-950 h-[360px] sm:h-[430px] md:h-[480px] lg:h-full">
+                    {/* Ambient Blurred Backdrop */}
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={item.image_url}
+                      alt=""
+                      aria-hidden="true"
+                      loading={idx === 0 ? 'eager' : 'lazy'}
+                      className="absolute inset-0 w-full h-full object-cover object-center scale-110 blur-2xl opacity-35 saturate-125 pointer-events-none select-none"
+                    />
+                    {/* Main Crisp Full-Fit Nail Photo */}
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={item.image_url}
                       alt={altText}
                       loading={idx === 0 ? 'eager' : 'lazy'}
-                      className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+                      className="relative z-[1] w-full h-full object-contain object-center drop-shadow-[0_12px_28px_rgba(0,0,0,0.45)] group-hover:scale-[1.02] transition-transform duration-700 ease-out"
                     />
 
                     {/* Subtle Luxury Gradient Overlay */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-80 group-hover:opacity-90 transition-opacity pointer-events-none" />
+                    <div className="absolute inset-0 z-[2] bg-gradient-to-t from-black/45 via-transparent to-transparent opacity-75 group-hover:opacity-85 transition-opacity pointer-events-none" />
 
                     {/* Category Badge */}
                     <div className="absolute top-4 left-4 sm:top-5 sm:left-5 z-20">
@@ -200,7 +210,7 @@ export function FeaturedLookbookSlider({ items, locale }: FeaturedLookbookSlider
                   </div>
 
                   {/* Right Editorial Content Panel */}
-                  <div className="lg:col-span-6 p-5 sm:p-8 lg:p-10 xl:p-12 flex flex-col justify-between bg-gradient-to-br from-white via-salon-50/40 to-champagne-50/30 space-y-5 lg:h-full">
+                  <div className="lg:col-span-7 p-5 sm:p-8 lg:p-10 xl:p-12 flex flex-col justify-between bg-gradient-to-br from-white via-salon-50/40 to-champagne-50/30 space-y-5 lg:h-full">
                     <div className="space-y-4">
                       <div className="flex flex-wrap items-center gap-2 text-[11px] sm:text-xs font-semibold text-champagne-700 uppercase tracking-widest">
                         <span>{isVi ? 'Mẫu Móng Thịnh Hành' : 'Trending Nail Design'}</span>

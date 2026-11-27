@@ -194,12 +194,21 @@ export default async function AboutPage({
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 relative">
-            <div className="rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-white">
+            <div className="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-salon-950 h-[420px] sm:h-[480px] lg:h-[520px]">
+              {/* Ambient Blurred Backdrop */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={storyImage}
+                alt=""
+                aria-hidden="true"
+                className="absolute inset-0 w-full h-full object-cover object-center scale-110 blur-2xl opacity-35 saturate-125 pointer-events-none select-none"
+              />
+              {/* Main Full-Fit Story Image */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={storyImage}
                 alt={storyTitle}
-                className="w-full h-[450px] object-cover"
+                className="relative z-[1] w-full h-full object-contain object-center"
               />
             </div>
           </div>
